@@ -1,0 +1,22 @@
+# Java build output
+*.class
+/bin/
+/out/
+/target/
+/build/
+*.jar
+!dist/*.jar
+
+# IDE and operating system files
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local runtime data
+patients.txt
+patients-*.tmp
