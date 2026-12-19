@@ -37,3 +37,4 @@ Import the `src` directory into an Eclipse Java 25 project, preserving the `Hosp
 University of Nicosia · BSc Computer Science · Java programming project.
 
 This is an educational prototype. Use fictional patient data only.
+<img src="Screenshot 2026-12-19 185232.png" alt="PulseDesk screenshot" width="100">
